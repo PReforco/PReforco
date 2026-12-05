@@ -13,9 +13,8 @@
 ## 🛠️ Technologies & Platforms
 
 ### Networking & Security
-- 🔹 Cisco (Nexus, Enterprise Switching & Routing)
-- 🔹 Fortinet (FortiGate — AV, IPS, SSL Inspection)
-- 🔹 VoIP & Wireless Infrastructure
+- 🔹 Cisco, Fortinet, Palo Alto, Checkpoint
+- 🔹 VoIP & Wireless Infrastructure 
 - 🔹 Network Architecture & Large-Scale Design
 
 ### Observability & Logging
